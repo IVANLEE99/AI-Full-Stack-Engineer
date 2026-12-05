@@ -1,0 +1,26 @@
+[project]
+name = "langgraph-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Youngs羊示", email = "18308725+IVANLEE99@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-core>=1.9.1",
+    "langchain-openai>=1.8.7",
+    "langgraph>=1.2.25",
+    "openai>=3.63.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langgraph = "langgraph:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false

@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 环境变量（含 API Key，禁止提交）
+.env
+.env.local
+
+# 运行产物
+graph.png
+*.log
+
+# 备份笔记
+*_backup.md
